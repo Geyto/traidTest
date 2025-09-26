@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import '../assets/fonts.css';
+
+body{
+  background: #050505;
+  color: white;
+  font-family: 'Golos Text', sans-serif;
+}
+
+input{
+  display: inline-block;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background-image:
+          linear-gradient(#191919, #191919),
+          linear-gradient(0deg, #000000, #999999);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+  outline: none;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+input::placeholder{
+  color: #999999;
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.toggle input[type="checkbox"] {
+  display: none;
+}
+.toggle input[type="checkbox"] + label {
+  display: block;
+  position: relative;
+  width: 2.25em;
+  height: 1.25em;
+  border-radius: 1em;
+  background: #1F1F1F;
+  box-shadow: 0 1.5px 2px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-transition: background 0.1s ease-in-out;
+  transition: background 0.1s ease-in-out;
+}
+.toggle input[type="checkbox"] + label:before {
+  content: "";
+  display: block;
+  width: 0.75em;
+  height: 0.75em;
+  border-radius: 50%;
+  background: #050505;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  -webkit-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+.toggle input[type="checkbox"]:checked + label{
+  background: #00BDDD;
+}
+.toggle input[type="checkbox"]:checked + label:before {
+  left: 20px;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px; /* ширина */
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #333; /* цвет бегунка */
+  border-radius: 9999px; /* скруглённый */
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent; /* фон */
+}
+.activeLink path {
+  fill: #00BDDD;
+}
